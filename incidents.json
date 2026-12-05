@@ -1,0 +1,144 @@
+{
+  "fetched": "2026-12-05T16:50:53Z",
+  "source": "511.org",
+  "events": [
+    {
+      "id": "511.org/1585726",
+      "status": "ACTIVE",
+      "type": "INCIDENT",
+      "subtypes": [
+        "Fog"
+      ],
+      "severity": "Moderate",
+      "headline": "CHP : Fog on I-280 Northbound at Golf Course Dr (Unincorporated). Lane affected. Traffic advisory in effect.",
+      "description": "",
+      "created": "2026-12-05T14:44Z",
+      "updated": "2026-12-05T16:02Z",
+      "lon": -122.369911,
+      "lat": 37.545374,
+      "roads": [
+        {
+          "name": "I-280 N",
+          "direction": "Northbound",
+          "from": "Golf Course Dr",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "id": "511.org/1585731",
+      "status": "ACTIVE",
+      "type": "INCIDENT",
+      "subtypes": [
+        "High winds"
+      ],
+      "severity": "Major",
+      "headline": "CHP : High winds on I-80 Eastbound and Westbound between Bay Bridge - Toll Plaza (Oakland) and Fremont St (San Francisco). Lanes affected. Traffic advisory in effect.",
+      "description": "",
+      "created": "2026-12-05T15:22Z",
+      "updated": "2026-12-05T16:02Z",
+      "lon": -122.31379,
+      "lat": 37.824756,
+      "roads": [
+        {
+          "name": "I-80 W",
+          "direction": "Eastbound and Westbound",
+          "from": "Bay Bridge - Toll Plaza",
+          "to": "Fremont St"
+        }
+      ]
+    },
+    {
+      "id": "511.org/1585734",
+      "status": "ACTIVE",
+      "type": "INCIDENT",
+      "subtypes": [
+        "Fire"
+      ],
+      "severity": "Moderate",
+      "headline": "CHP : Fire on CA-87 Northbound exiting at Curtner Ave (San Jose). Lane affected. Expect delays.",
+      "description": "",
+      "created": "2026-12-05T15:36Z",
+      "updated": "2026-12-05T16:24Z",
+      "lon": -121.871134,
+      "lat": 37.29049,
+      "roads": [
+        {
+          "name": "CA-87 N",
+          "direction": "Northbound",
+          "from": "Curtner Ave",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "id": "511.org/1585739",
+      "status": "ACTIVE",
+      "type": "INCIDENT",
+      "subtypes": [
+        "Traffic Hazard"
+      ],
+      "severity": "Moderate",
+      "headline": "CHP : Traffic Hazard on I-580 Westbound east of El Charro Rd (Pleasanton). 3rd lane from the left affected. Expect delays.",
+      "description": "",
+      "created": "2026-12-05T16:18Z",
+      "updated": "2026-12-05T16:19Z",
+      "lon": -121.84502,
+      "lat": 37.701322,
+      "roads": [
+        {
+          "name": "I-580 W",
+          "direction": "Westbound",
+          "from": "El Charro Rd",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "id": "511.org/1585743",
+      "status": "ACTIVE",
+      "type": "INCIDENT",
+      "subtypes": [
+        "Traffic Collision with Injuries"
+      ],
+      "severity": "Moderate",
+      "headline": "CHP : Traffic Collision with Injuries on CA-84 Eastbound north of Vallecitos Rd (Livermore). Lane affected. Expect delays.",
+      "description": "",
+      "created": "2026-12-05T16:38Z",
+      "updated": "2026-12-05T16:46Z",
+      "lon": -121.798764,
+      "lat": 37.637423,
+      "roads": [
+        {
+          "name": "CA-84 E",
+          "direction": "Eastbound",
+          "from": "Vallecitos Rd",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "id": "511.org/1585746",
+      "status": "ACTIVE",
+      "type": "INCIDENT",
+      "subtypes": [
+        "Traffic Hazard"
+      ],
+      "severity": "Moderate",
+      "headline": "CHP : Traffic Hazard on I-680 Southbound north of Crow Canyon Rd (San Ramon). 2nd lane from the left affected. Expect delays.",
+      "description": "",
+      "created": "2026-12-05T16:45Z",
+      "updated": "2026-12-05T16:47Z",
+      "lon": -121.97722,
+      "lat": 37.780831,
+      "roads": [
+        {
+          "name": "I-680 S",
+          "direction": "Southbound",
+          "from": "Crow Canyon Rd",
+          "to": ""
+        }
+      ]
+    }
+  ]
+}
