@@ -1,0 +1,75 @@
+{
+  "fetched": "2026-12-12T11:25:46Z",
+  "source": "511.org",
+  "events": [
+    {
+      "id": "511.org/1587506",
+      "status": "ACTIVE",
+      "type": "INCIDENT",
+      "subtypes": [
+        "Fog"
+      ],
+      "severity": "Minor",
+      "headline": "CHP : Fog on N Vasco Rd Northbound and Southbound at Alameda-contra Costa County Line (Livermore). Lanes affected. Traffic advisory in effect.",
+      "description": "",
+      "created": "2026-12-10T03:15Z",
+      "updated": "2026-12-12T04:00Z",
+      "lon": -121.71654,
+      "lat": 37.77754,
+      "roads": [
+        {
+          "name": "N Vasco Rd N",
+          "direction": "Northbound and Southbound",
+          "from": "Alameda-contra Costa County Line",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "id": "511.org/1588720",
+      "status": "ACTIVE",
+      "type": "INCIDENT",
+      "subtypes": [
+        "Traffic Collision with Injuries"
+      ],
+      "severity": "Major",
+      "headline": "CHP : Traffic Collision with Injuries on US-101 Northbound at Oregon Expy (Palo Alto). All lanes closed. Expect delays.",
+      "description": "",
+      "created": "2026-12-12T10:01Z",
+      "updated": "2026-12-12T11:02Z",
+      "lon": -122.117229,
+      "lat": 37.443544,
+      "roads": [
+        {
+          "name": "US-101 N",
+          "direction": "Northbound",
+          "from": "Oregon Expy",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "id": "511.org/1588730",
+      "status": "ACTIVE",
+      "type": "INCIDENT",
+      "subtypes": [
+        "Traffic Collision"
+      ],
+      "severity": "Moderate",
+      "headline": "CHP : Traffic Collision on US-101 Northbound south of Embarcadero Rd (Palo Alto). Lane affected. Expect delays.",
+      "description": "",
+      "created": "2026-12-12T11:16Z",
+      "updated": "2026-12-12T11:22Z",
+      "lon": -122.125414,
+      "lat": 37.451277,
+      "roads": [
+        {
+          "name": "US-101 N",
+          "direction": "Northbound",
+          "from": "Embarcadero Rd",
+          "to": ""
+        }
+      ]
+    }
+  ]
+}
