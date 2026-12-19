@@ -1,0 +1,420 @@
+{
+  "fetched": "2026-12-19T14:41:10Z",
+  "source": "511.org",
+  "events": [
+    {
+      "id": "511.org/1591515",
+      "status": "ACTIVE",
+      "type": "INCIDENT",
+      "subtypes": [
+        "Traffic Collision with Injuries"
+      ],
+      "severity": "Unknown",
+      "headline": "CHP : Traffic Collision with Injuries on CA-37 Westbound west of Fairgrounds Dr (Vallejo). Right shoulder open. Expect delays.",
+      "description": "",
+      "created": "2026-12-19T09:15Z",
+      "updated": "2026-12-19T11:40Z",
+      "lon": -122.22894,
+      "lat": 38.141487,
+      "roads": [
+        {
+          "name": "CA-37 W",
+          "direction": "Westbound",
+          "from": "Fairgrounds Dr",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "id": "511.org/1591524",
+      "status": "ACTIVE",
+      "type": "INCIDENT",
+      "subtypes": [
+        "Traffic Collision"
+      ],
+      "severity": "Moderate",
+      "headline": "CHP : Traffic Collision on I-280 Northbound south of CA-17 S (San Jose). Left lane blocked. Expect delays.",
+      "description": "",
+      "created": "2026-12-19T09:46Z",
+      "updated": "2026-12-19T11:16Z",
+      "lon": -121.940817,
+      "lat": 37.317339,
+      "roads": [
+        {
+          "name": "I-280 N",
+          "direction": "Northbound",
+          "from": "CA-17 S",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "id": "511.org/1591529",
+      "status": "ACTIVE",
+      "type": "INCIDENT",
+      "subtypes": [
+        "Traffic Collision with Injuries"
+      ],
+      "severity": "Major",
+      "headline": "CHP : Traffic Collision with Injuries on I-80 Westbound east of Pedrick Rd (Dixon). Off Ramp affected. Expect delays.",
+      "description": "",
+      "created": "2026-12-19T09:58Z",
+      "updated": "2026-12-19T10:30Z",
+      "lon": -121.8113,
+      "lat": 38.48295,
+      "roads": [
+        {
+          "name": "I-80 W",
+          "direction": "Westbound",
+          "from": "Pedrick Rd",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "id": "511.org/1591537",
+      "status": "ACTIVE",
+      "type": "INCIDENT",
+      "subtypes": [
+        "Traffic Collision with Injuries"
+      ],
+      "severity": "Unknown",
+      "headline": "CHP : Traffic Collision with Injuries on I-880 Northbound south of 29TH Ave (Oakland). Lanes open. Expect delays.",
+      "description": "",
+      "created": "2026-12-19T11:04Z",
+      "updated": "2026-12-19T13:06Z",
+      "lon": -122.2309,
+      "lat": 37.774249,
+      "roads": [
+        {
+          "name": "I-880 N",
+          "direction": "Northbound",
+          "from": "29TH Ave",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "id": "511.org/1591540",
+      "status": "ACTIVE",
+      "type": "INCIDENT",
+      "subtypes": [
+        "Traffic Collision"
+      ],
+      "severity": "Major",
+      "headline": "CHP : Traffic Collision on I-680 Northbound at I-780 E (Benicia). Off Ramp affected. Expect delays.",
+      "description": "",
+      "created": "2026-12-19T11:41Z",
+      "updated": "2026-12-19T14:13Z",
+      "lon": -122.130402,
+      "lat": 38.059332,
+      "roads": [
+        {
+          "name": "I-680 N",
+          "direction": "Northbound",
+          "from": "I-780 E",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "id": "511.org/1591546",
+      "status": "ACTIVE",
+      "type": "INCIDENT",
+      "subtypes": [
+        "Traffic Collision with Injuries"
+      ],
+      "severity": "Moderate",
+      "headline": "CHP : Traffic Collision with Injuries on I-680 Southbound south of Montague Expy (Milpitas). Lane blocked. Expect delays.",
+      "description": "",
+      "created": "2026-12-19T12:30Z",
+      "updated": "2026-12-19T13:42Z",
+      "lon": -121.879205,
+      "lat": 37.410066,
+      "roads": [
+        {
+          "name": "I-680 S",
+          "direction": "Southbound",
+          "from": "Montague Expy",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "id": "511.org/1591547",
+      "status": "ACTIVE",
+      "type": "INCIDENT",
+      "subtypes": [
+        "Traffic Collision with Injuries"
+      ],
+      "severity": "Moderate",
+      "headline": "CHP : Traffic Collision with Injuries on I-880 Northbound south of Whipple Rd (Hayward). Right shoulder affected. Expect delays.",
+      "description": "",
+      "created": "2026-12-19T13:07Z",
+      "updated": "2026-12-19T14:24Z",
+      "lon": -122.064142,
+      "lat": 37.603428,
+      "roads": [
+        {
+          "name": "I-880 N",
+          "direction": "Northbound",
+          "from": "Whipple Rd",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "id": "511.org/1591553",
+      "status": "ACTIVE",
+      "type": "INCIDENT",
+      "subtypes": [
+        "Traffic Hazard"
+      ],
+      "severity": "Moderate",
+      "headline": "CHP : Traffic Hazard on I-580 Westbound at CA-84 W (Livermore). Left lane affected. Expect delays.",
+      "description": "",
+      "created": "2026-12-19T13:45Z",
+      "updated": "2026-12-19T13:45Z",
+      "lon": -121.8083,
+      "lat": 37.701012,
+      "roads": [
+        {
+          "name": "I-580 W",
+          "direction": "Westbound",
+          "from": "CA-84 W",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "id": "511.org/1591554",
+      "status": "ACTIVE",
+      "type": "INCIDENT",
+      "subtypes": [
+        "Traffic Collision with Injuries"
+      ],
+      "severity": "Major",
+      "headline": "CHP : Traffic Collision with Injuries on I-80 Eastbound west of Carquinez Bridge - Toll Plaza (Vallejo). Right lane blocked. Expect delays.",
+      "description": "",
+      "created": "2026-12-19T13:48Z",
+      "updated": "2026-12-19T14:06Z",
+      "lon": -122.226636,
+      "lat": 38.069178,
+      "roads": [
+        {
+          "name": "I-80 E",
+          "direction": "Eastbound",
+          "from": "Carquinez Bridge - Toll Plaza",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "id": "511.org/1591555",
+      "status": "ACTIVE",
+      "type": "INCIDENT",
+      "subtypes": [
+        "Traffic Collision with Injuries"
+      ],
+      "severity": "Major",
+      "headline": "CHP : Traffic Collision with Injuries on CA-1 Northbound north of Gravenstein Hwy (Valley Ford). Lane affected. Expect delays.",
+      "description": "",
+      "created": "2026-12-19T13:50Z",
+      "updated": "2026-12-19T14:40Z",
+      "lon": -123.124451,
+      "lat": 38.450465,
+      "roads": [
+        {
+          "name": "CA-1 N",
+          "direction": "Northbound",
+          "from": "Gravenstein Hwy",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "id": "511.org/1591556",
+      "status": "ACTIVE",
+      "type": "INCIDENT",
+      "subtypes": [
+        "Traffic Collision with Injuries"
+      ],
+      "severity": "Moderate",
+      "headline": "CHP : Traffic Collision with Injuries on I-580 Eastbound west of El Charro Rd (Pleasanton). Lane affected. Expect delays.",
+      "description": "",
+      "created": "2026-12-19T13:50Z",
+      "updated": "2026-12-19T14:37Z",
+      "lon": -121.854366,
+      "lat": 37.701161,
+      "roads": [
+        {
+          "name": "I-580 E",
+          "direction": "Eastbound",
+          "from": "El Charro Rd",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "id": "511.org/1591558",
+      "status": "ACTIVE",
+      "type": "INCIDENT",
+      "subtypes": [
+        "Traffic Collision"
+      ],
+      "severity": "Moderate",
+      "headline": "CHP : Traffic Collision on I-580 Westbound at I-980 W (Oakland). Right lane blocked. Expect delays.",
+      "description": "",
+      "created": "2026-12-19T13:57Z",
+      "updated": "2026-12-19T14:35Z",
+      "lon": -122.260875,
+      "lat": 37.822695,
+      "roads": [
+        {
+          "name": "I-580 W",
+          "direction": "Westbound",
+          "from": "I-980 W",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "id": "511.org/1591560",
+      "status": "ACTIVE",
+      "type": "INCIDENT",
+      "subtypes": [
+        "Traffic Collision"
+      ],
+      "severity": "Moderate",
+      "headline": "CHP : Traffic Collision on I-980 Westbound at CA-24 W (Oakland). Lane affected. Expect delays.",
+      "description": "",
+      "created": "2026-12-19T14:03Z",
+      "updated": "2026-12-19T14:03Z",
+      "lon": -122.26851,
+      "lat": 37.824412,
+      "roads": [
+        {
+          "name": "I-980 W",
+          "direction": "Westbound",
+          "from": "CA-24 W",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "id": "511.org/1591561",
+      "status": "ACTIVE",
+      "type": "INCIDENT",
+      "subtypes": [
+        "Traffic Collision"
+      ],
+      "severity": "Moderate",
+      "headline": "CHP : Traffic Collision on I-80 Westbound east of Solano Ave (Richmond). Right shoulder affected. Expect delays.",
+      "description": "",
+      "created": "2026-12-19T14:10Z",
+      "updated": "2026-12-19T14:11Z",
+      "lon": -122.324122,
+      "lat": 37.94145,
+      "roads": [
+        {
+          "name": "I-80 W",
+          "direction": "Westbound",
+          "from": "Solano Ave",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "id": "511.org/1591563",
+      "status": "ACTIVE",
+      "type": "INCIDENT",
+      "subtypes": [
+        "Traffic Collision"
+      ],
+      "severity": "Unknown",
+      "headline": "CHP : Traffic Collision on I-680 Southbound north of Vargas Rd (Fremont). Center Divider open. Expect delays.",
+      "description": "",
+      "created": "2026-12-19T14:18Z",
+      "updated": "2026-12-19T14:39Z",
+      "lon": -121.915845,
+      "lat": 37.555539,
+      "roads": [
+        {
+          "name": "I-680 S",
+          "direction": "Southbound",
+          "from": "Vargas Rd",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "id": "511.org/1591565",
+      "status": "ACTIVE",
+      "type": "INCIDENT",
+      "subtypes": [
+        "Traffic Collision"
+      ],
+      "severity": "Moderate",
+      "headline": "CHP : Traffic Collision on I-580 Eastbound west of Grove Way (Castro Valley). Right shoulder affected. Expect delays.",
+      "description": "",
+      "created": "2026-12-19T14:36Z",
+      "updated": "2026-12-19T14:36Z",
+      "lon": -122.052114,
+      "lat": 37.693236,
+      "roads": [
+        {
+          "name": "I-580 E",
+          "direction": "Eastbound",
+          "from": "Grove Way",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "id": "511.org/1591566",
+      "status": "ACTIVE",
+      "type": "INCIDENT",
+      "subtypes": [
+        "Disabled vehicle"
+      ],
+      "severity": "Moderate",
+      "headline": "CHP : Disabled vehicle on CA-17 Northbound south of San Tomas Expy (Campbell). Lane affected. Expect delays.",
+      "description": "",
+      "created": "2026-12-19T14:37Z",
+      "updated": "2026-12-19T14:37Z",
+      "lon": -121.948786,
+      "lat": 37.265743,
+      "roads": [
+        {
+          "name": "CA-17 N",
+          "direction": "Northbound",
+          "from": "San Tomas Expy",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "id": "511.org/1591567",
+      "status": "ACTIVE",
+      "type": "INCIDENT",
+      "subtypes": [
+        "Disabled vehicle"
+      ],
+      "severity": "Moderate",
+      "headline": "CHP : Disabled vehicle on CA-17 Northbound south of Mt Hermon Rd (Scotts Valley). Left lane affected. Expect delays.",
+      "description": "",
+      "created": "2026-12-19T14:37Z",
+      "updated": "2026-12-19T14:37Z",
+      "lon": -122.022443,
+      "lat": 37.032439,
+      "roads": [
+        {
+          "name": "CA-17 N",
+          "direction": "Northbound",
+          "from": "Mt Hermon Rd",
+          "to": ""
+        }
+      ]
+    }
+  ]
+}
