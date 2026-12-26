@@ -1,0 +1,352 @@
+{
+  "fetched": "2026-12-26T18:39:11Z",
+  "source": "511.org",
+  "events": [
+    {
+      "id": "511.org/1594024",
+      "status": "ACTIVE",
+      "type": "INCIDENT",
+      "subtypes": [
+        "High winds"
+      ],
+      "severity": "Major",
+      "headline": "CHP : High winds on CA-92 Eastbound and Westbound between San Mateo Bridge - Toll Plaza (Hayward) and Foster City Blvd (Foster City). Lanes affected. Traffic advisory in effect.",
+      "description": "",
+      "created": "2026-12-26T14:20Z",
+      "updated": "2026-12-26T18:00Z",
+      "lon": -122.23603518303869,
+      "lat": 37.592962454032687,
+      "roads": [
+        {
+          "name": "CA-92 W",
+          "direction": "Eastbound and Westbound",
+          "from": "San Mateo Bridge - Toll Plaza",
+          "to": "Foster City Blvd"
+        }
+      ]
+    },
+    {
+      "id": "511.org/1594035",
+      "status": "ACTIVE",
+      "type": "INCIDENT",
+      "subtypes": [
+        "High winds"
+      ],
+      "severity": "Major",
+      "headline": "CHP : High winds on I-80 Eastbound and Westbound between Bay Bridge - Toll Plaza (Oakland) and Fremont St (San Francisco). Lanes affected. Traffic advisory in effect.",
+      "description": "",
+      "created": "2026-12-26T15:28Z",
+      "updated": "2026-12-26T18:00Z",
+      "lon": -122.368571187995,
+      "lat": 37.8068913519609,
+      "roads": [
+        {
+          "name": "I-80 W",
+          "direction": "Eastbound and Westbound",
+          "from": "Bay Bridge - Toll Plaza",
+          "to": "Fremont St"
+        }
+      ]
+    },
+    {
+      "id": "511.org/1594074",
+      "status": "ACTIVE",
+      "type": "INCIDENT",
+      "subtypes": [
+        "Traffic Collision"
+      ],
+      "severity": "Major",
+      "headline": "CHP : Traffic Collision on CA-24 Eastbound east of I-580 W (Oakland). Off Ramp affected. Expect delays.",
+      "description": "",
+      "created": "2026-12-26T17:45Z",
+      "updated": "2026-12-26T18:38Z",
+      "lon": -122.26726,
+      "lat": 37.8266,
+      "roads": [
+        {
+          "name": "CA-24 E",
+          "direction": "Eastbound",
+          "from": "I-580 W",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "id": "511.org/1594091",
+      "status": "ACTIVE",
+      "type": "INCIDENT",
+      "subtypes": [
+        "Landslide"
+      ],
+      "severity": "Major",
+      "headline": "CHP : Landslide on CA-1 Northbound and Southbound north of Panoramic Hwy (Unincorporated). Lane blocked. Expect delays.",
+      "description": "",
+      "created": "2026-12-26T18:13Z",
+      "updated": "2026-12-26T18:27Z",
+      "lon": -122.553713,
+      "lat": 37.88413,
+      "roads": [
+        {
+          "name": "CA-1 N",
+          "direction": "Northbound and Southbound",
+          "from": "Panoramic Hwy",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "id": "511.org/1594092",
+      "status": "ACTIVE",
+      "type": "INCIDENT",
+      "subtypes": [
+        "Traffic Hazard"
+      ],
+      "severity": "Minor",
+      "headline": "CHP : Traffic Hazard on CA-12 Eastbound ramp to US-101 N (Santa Rosa). Lanes blocked. Expect delays.",
+      "description": "",
+      "created": "2026-12-26T18:14Z",
+      "updated": "2026-12-26T18:18Z",
+      "lon": -122.715267,
+      "lat": 38.431017,
+      "roads": [
+        {
+          "name": "CA-12 E",
+          "direction": "Eastbound",
+          "from": "US-101 N",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "id": "511.org/1594096",
+      "status": "ACTIVE",
+      "type": "INCIDENT",
+      "subtypes": [
+        "Vehicle fire"
+      ],
+      "severity": "Moderate",
+      "headline": "CHP : Vehicle fire on I-580 Eastbound at N Flynn Rd (Livermore). Right shoulder affected. Expect delays.",
+      "description": "",
+      "created": "2026-12-26T18:20Z",
+      "updated": "2026-12-26T18:24Z",
+      "lon": -121.662296,
+      "lat": 37.71868,
+      "roads": [
+        {
+          "name": "I-580 E",
+          "direction": "Eastbound",
+          "from": "N Flynn Rd",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "id": "511.org/1594099",
+      "status": "ACTIVE",
+      "type": "INCIDENT",
+      "subtypes": [
+        "Flooding",
+        "Landslide"
+      ],
+      "severity": "Major",
+      "headline": "CHP : Flooding and Landslide on CA-29 Northbound and Southbound between Tubbs Ln (Calistoga) and Robert Louis Stevenson State Park (Calistoga). Lanes affected. Expect delays.",
+      "description": "",
+      "created": "2026-12-26T18:20Z",
+      "updated": "2026-12-26T18:20Z",
+      "lon": -122.5955,
+      "lat": 38.60563,
+      "roads": [
+        {
+          "name": "CA-29 N",
+          "direction": "Northbound and Southbound",
+          "from": "Tubbs Ln",
+          "to": "Robert Louis Stevenson State Park"
+        }
+      ]
+    },
+    {
+      "id": "511.org/1594100",
+      "status": "ACTIVE",
+      "type": "INCIDENT",
+      "subtypes": [
+        "Traffic Collision"
+      ],
+      "severity": "Moderate",
+      "headline": "CHP : Traffic Collision on I-80 Eastbound west of Appian Way (Pinole). Lanes affected. Expect delays.",
+      "description": "",
+      "created": "2026-12-26T18:23Z",
+      "updated": "2026-12-26T18:38Z",
+      "lon": -122.307909,
+      "lat": 37.99184,
+      "roads": [
+        {
+          "name": "I-80 E",
+          "direction": "Eastbound",
+          "from": "Appian Way",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "id": "511.org/1594102",
+      "status": "ACTIVE",
+      "type": "INCIDENT",
+      "subtypes": [
+        "Traffic Collision"
+      ],
+      "severity": "Moderate",
+      "headline": "CHP : Traffic Collision on US-101 Northbound north of 3RD ST (San Rafael) (San Rafael). 2nd lane from the left blocked. Expect delays.",
+      "description": "",
+      "created": "2026-12-26T18:23Z",
+      "updated": "2026-12-26T18:34Z",
+      "lon": -122.518632,
+      "lat": 37.967561,
+      "roads": [
+        {
+          "name": "US-101 N",
+          "direction": "Northbound",
+          "from": "3RD ST (San Rafael)",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "id": "511.org/1594103",
+      "status": "ACTIVE",
+      "type": "INCIDENT",
+      "subtypes": [
+        "Disabled vehicle"
+      ],
+      "severity": "Moderate",
+      "headline": "CHP : Disabled vehicle on I-280 Northbound south of Trousdale Dr (Burlingame). Lane blocked. Expect delays.",
+      "description": "",
+      "created": "2026-12-26T18:24Z",
+      "updated": "2026-12-26T18:36Z",
+      "lon": -122.400949,
+      "lat": 37.576402,
+      "roads": [
+        {
+          "name": "I-280 N",
+          "direction": "Northbound",
+          "from": "Trousdale Dr",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "id": "511.org/1594105",
+      "status": "ACTIVE",
+      "type": "INCIDENT",
+      "subtypes": [
+        "Traffic Collision"
+      ],
+      "severity": "Minor",
+      "headline": "CHP : Traffic Collision on I-580 Eastbound east of Hopyard Rd (Pleasanton). Lane affected. Expect delays.",
+      "description": "",
+      "created": "2026-12-26T18:29Z",
+      "updated": "2026-12-26T18:29Z",
+      "lon": -121.904489,
+      "lat": 37.701542,
+      "roads": [
+        {
+          "name": "I-580 E",
+          "direction": "Eastbound",
+          "from": "Hopyard Rd",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "id": "511.org/1594106",
+      "status": "ACTIVE",
+      "type": "INCIDENT",
+      "subtypes": [
+        "Traffic Hazard"
+      ],
+      "severity": "Moderate",
+      "headline": "CHP : Traffic Hazard on US-101 Northbound ramp to CA-85 N (san Jose) (San Jose). Left lane affected. Expect delays.",
+      "description": "",
+      "created": "2026-12-26T18:29Z",
+      "updated": "2026-12-26T18:31Z",
+      "lon": -121.762061,
+      "lat": 37.238208,
+      "roads": [
+        {
+          "name": "US-101 N",
+          "direction": "Northbound",
+          "from": "CA-85 N (san Jose)",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "id": "511.org/1594107",
+      "status": "ACTIVE",
+      "type": "INCIDENT",
+      "subtypes": [
+        "Traffic Hazard"
+      ],
+      "severity": "Moderate",
+      "headline": "CHP : Traffic Hazard on I-205 Eastbound west of W Grant Line Rd (Tracy). Lane affected. Expect delays.",
+      "description": "",
+      "created": "2026-12-26T18:30Z",
+      "updated": "2026-12-26T18:30Z",
+      "lon": -121.467835,
+      "lat": 37.752049,
+      "roads": [
+        {
+          "name": "I-205 E",
+          "direction": "Eastbound",
+          "from": "W Grant Line Rd",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "id": "511.org/1594108",
+      "status": "ACTIVE",
+      "type": "INCIDENT",
+      "subtypes": [
+        "Flooding"
+      ],
+      "severity": "Moderate",
+      "headline": "CHP : Flooding on CA-116 Northbound and Southbound at Mirabel Rd (Forestville). Lanes affected. Expect delays.",
+      "description": "",
+      "created": "2026-12-26T18:31Z",
+      "updated": "2026-12-26T18:31Z",
+      "lon": -122.89478,
+      "lat": 38.47368,
+      "roads": [
+        {
+          "name": "CA-116",
+          "direction": "Northbound and Southbound",
+          "from": "Mirabel Rd",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "id": "511.org/1594109",
+      "status": "ACTIVE",
+      "type": "INCIDENT",
+      "subtypes": [
+        "Traffic Collision"
+      ],
+      "severity": "Moderate",
+      "headline": "CHP : Traffic Collision on I-280 Southbound north of San Bruno Ave W (San Bruno). Lane blocked. Expect delays.",
+      "description": "",
+      "created": "2026-12-26T18:38Z",
+      "updated": "2026-12-26T18:38Z",
+      "lon": -122.425998,
+      "lat": 37.620402,
+      "roads": [
+        {
+          "name": "I-280 S",
+          "direction": "Southbound",
+          "from": "San Bruno Ave W",
+          "to": ""
+        }
+      ]
+    }
+  ]
+}
